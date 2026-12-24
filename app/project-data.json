@@ -1,0 +1,44 @@
+{
+  "projects": [
+    {
+      "name": "Contributor Welcome Hub",
+      "owner": "Avery Chen",
+      "status": "On track",
+      "recentActivity": "Published the updated first-contribution guide and requested review from maintainers.",
+      "priority": "High",
+      "summary": "Make it easier for new contributors to find a good first issue and understand the review flow."
+    },
+    {
+      "name": "Accessibility Refresh",
+      "owner": "Jordan Ellis",
+      "status": "In progress",
+      "recentActivity": "Completed keyboard-navigation checks for the dashboard and logged three follow-up fixes.",
+      "priority": "High",
+      "summary": "Improve keyboard access, focus visibility, and screen-reader support across shared components."
+    },
+    {
+      "name": "Release Notes Toolkit",
+      "owner": "Priya Nair",
+      "status": "At risk",
+      "recentActivity": "The draft changelog format is ready, but the automation test is waiting on sample release data.",
+      "priority": "Medium",
+      "summary": "Give release captains a consistent way to collect and publish contributor-facing updates."
+    },
+    {
+      "name": "Team Metrics Explorer",
+      "owner": "Mateo Silva",
+      "status": "Planning",
+      "recentActivity": "Held a discovery session with three teams and captured the first set of reporting questions.",
+      "priority": "Low",
+      "summary": "Explore lightweight, privacy-conscious metrics that help teams spot collaboration trends."
+    },
+    {
+      "name": "Documentation Search",
+      "owner": "Sam Okafor",
+      "status": "Blocked",
+      "recentActivity": "Waiting for the platform team to confirm the indexing schedule before implementation can begin.",
+      "priority": "High",
+      "summary": "Help contributors find relevant guidance quickly without needing to know the documentation structure."
+    }
+  ]
+}
